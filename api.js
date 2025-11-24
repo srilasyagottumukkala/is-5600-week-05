@@ -116,5 +116,6 @@ module.exports = autoCatch({
   editProduct,
   deleteProduct,
   createOrder,
-  listOrders
+  listOrders,
+  deleteOrder
 });
